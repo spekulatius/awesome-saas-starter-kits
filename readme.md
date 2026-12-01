@@ -63,6 +63,8 @@ Framework-agnostic or multi-framework starter kits sold or maintained as a stand
 - [Open SaaS](https://github.com/wasp-lang/open-saas) - Free, MIT-licensed React/Node.js boilerplate powered by the Wasp full-stack framework, with auth, Stripe/Polar payments, background jobs, and email sending built in.
 - [create-t3-app](https://github.com/t3-oss/create-t3-app) - CLI scaffolder for the T3 Stack (Next.js, tRPC, Prisma/Drizzle, Tailwind, NextAuth); a minimal, unopinionated foundation rather than a batteries-included SaaS kit.
 
+- [Zelo](https://github.com/JinPen-G/Zelo) - MIT-licensed NestJS and React SaaS foundation with multi-tenancy, role permissions, subscriptions, and pluggable business cores.
+
 ### Paid & Source-Available
 
 - [ShipFast](https://shipfa.st/) - One-time-purchase Next.js boilerplate popular in the indie hacker community, bundling auth, Stripe payments, transactional emails, and SEO.
